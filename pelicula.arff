@@ -1,0 +1,70 @@
+@relation peliculas
+
+@attribute genero {'Ciencia ficción',Terror,Animación,Acción,Romance,Aventura,Comedia,Suspenso,Drama,Misterio,Documental,Western,Fantasía,Musical,Crimen}
+@attribute restriccion_edad {-18,+18}
+@attribute calificacion_estrellas numeric
+@attribute duracion_minutos numeric
+@attribute precio_entrada numeric
+@attribute mirar_pelicula {Si,No}
+
+@data
+'Ciencia ficción',-18,4.5,128,18,Si
+Terror,+18,4,102,16.5,No
+Animación,-18,4.8,95,15,Si
+Acción,+18,3.5,118,19,No
+Romance,-18,4.2,110,17.5,Si
+Aventura,-18,4.4,134,18.5,Si
+Comedia,-18,3.8,98,15.5,No
+Suspenso,+18,4.6,121,18,Si
+'Ciencia ficción',-18,4.3,142,20,Si
+Terror,+18,2.5,91,14.5,No
+Animación,-18,4.7,89,15,Si
+Acción,+18,3.9,115,17,No
+Drama,-18,4.9,136,18.5,Si
+Misterio,-18,4.1,112,16.5,Si
+Comedia,-18,3.2,104,15.5,No
+Terror,+18,3.7,99,16,No
+Aventura,-18,4.5,129,18,Si
+Suspenso,+18,4.4,119,17.5,Si
+Romance,-18,3.6,106,16,No
+'Ciencia ficción',-18,4.6,148,21,Si
+Animación,-18,4.2,93,15,No
+Acción,+18,4,113,17,Si
+Drama,+18,4.7,131,18,Si
+Misterio,-18,4.3,117,17.5,Si
+Comedia,-18,3.9,96,15,No
+Terror,+18,3.1,94,15.5,No
+Documental,-18,4.8,108,16.5,Si
+Western,+18,4.2,124,17.5,No
+Fantasía,-18,4.5,138,19.5,Si
+'Ciencia ficción',-18,4.1,126,18.5,Si
+Suspenso,+18,3.8,107,16.5,No
+Fantasía,-18,4,114,17,Si
+Romance,-18,3.4,101,15.5,No
+Acción,+18,4.3,122,18,Si
+Terror,+18,2,88,14,No
+Comedia,-18,3.7,105,16,No
+Drama,+18,4.6,133,18,Si
+Animación,-18,4.9,97,16.5,Si
+Misterio,+18,4.1,116,17,No
+Aventura,-18,4.2,120,17.5,Si
+Musical,-18,4.4,125,18.5,Si
+'Ciencia ficción',+18,3.9,111,17.5,No
+Terror,+18,2.8,92,15,No
+Drama,-18,4.5,118,17,Si
+Crimen,+18,4.6,127,18.5,Si
+Fantasía,-18,4,109,16.5,No
+Comedia,-18,3.3,100,15.5,No
+Suspenso,+18,4.2,115,17,Si
+Aventura,-18,4.7,130,19,Si
+Romance,-18,4.1,108,16.5,No
+Acción,-18,3.8,117,17.5,Si
+Misterio,-18,4.3,123,18,Si
+'Ciencia ficción',+18,3.6,119,17.5,No
+Terror,+18,1.5,86,14,No
+Animación,-18,4.6,91,15,Si
+Crimen,+18,4.4,124,18,Si
+Acción,+18,4.1,116,17.5,No
+Drama,-18,4.5,129,18,Si
+Fantasía,-18,4.2,112,17,No
+Suspenso,+18,4.7,132,19,Si
